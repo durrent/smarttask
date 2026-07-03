@@ -1,0 +1,30 @@
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# App build output
+/app/build
+
+# Signing configs
+*.jks
+*.keystore
+
+# Google Services (jika ada, jangan push)
+# google-services.json
+
+# OS generated files
+Thumbs.db
+*.swp
+*~

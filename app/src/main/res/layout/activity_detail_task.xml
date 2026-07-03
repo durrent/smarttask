@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <EditText
+        android:id="@+id/edtTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Judul Task"
+        android:contentDescription="Masukkan Judul Tugas" />
+
+    <EditText
+        android:id="@+id/edtDesc"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Deskripsi"
+        android:layout_marginTop="10dp"
+        android:contentDescription="Masukkan Deskripsi Tugas" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="10dp">
+        
+        <Button
+            android:id="@+id/btnTTS"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Dengarkan Suara"
+            android:contentDescription="Tombol untuk membacakan isi tugas menggunakan Text To Speech" />
+            
+        <Button
+            android:id="@+id/btnMaps"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Buka di Maps"
+            android:layout_marginStart="8dp"
+            android:contentDescription="Tombol untuk membuka lokasi tugas di Google Maps atau Waze" />
+    </LinearLayout>
+
+    <Button
+        android:id="@+id/btnUpdate"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Update Task"
+        android:layout_marginTop="20dp"
+        android:contentDescription="Tombol Update Tugas" />
+
+    <Button
+        android:id="@+id/btnDelete"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Delete Task"
+        android:layout_marginTop="10dp"
+        android:backgroundTint="#D32F2F"
+        android:contentDescription="Tombol Hapus Tugas" />
+
+</LinearLayout>

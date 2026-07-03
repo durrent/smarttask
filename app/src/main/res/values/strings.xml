@@ -1,0 +1,17 @@
+<resources>
+
+    <string name="app_name">SmartTask</string>
+
+    <string name="today_task">Tugas Hari Ini</string>
+
+    <string name="all_task">Semua Tugas</string>
+
+    <string name="add_task">Tambah Tugas</string>
+
+    <string name="empty_task">Belum ada tugas.</string>
+
+    <string name="save">Simpan</string>
+
+    <string name="cancel">Batal</string>
+
+</resources>

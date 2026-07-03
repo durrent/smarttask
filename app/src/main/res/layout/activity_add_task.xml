@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F6FA">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Tambah Task"
+            android:textStyle="bold"
+            android:textSize="26sp"
+            android:textColor="#1976D2"/>
+
+        <!-- TITLE -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/edtTitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Judul Task"
+                android:contentDescription="Kolom input Judul Task"/>
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- DESCRIPTION -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/edtDesc"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Deskripsi"
+                android:minLines="3"
+                android:gravity="top"
+                android:contentDescription="Kolom input Deskripsi"/>
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- DATE -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/edtDate"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Tanggal"
+                android:focusable="false"
+                android:contentDescription="Tombol pilih Tanggal"/>
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- TIME -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/edtTime"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Jam"
+                android:focusable="false"
+                android:contentDescription="Tombol pilih Jam"/>
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- PRIORITY -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/edtPriority"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Prioritas (Normal / Penting / Sangat Penting)"
+                android:contentDescription="Kolom input Prioritas"/>
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- LOCATION -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/edtLocation"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Lokasi (Google Maps)"
+                android:contentDescription="Kolom input Lokasi untuk Google Maps"/>
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- SPEECH BUTTON -->
+        <Button
+            android:id="@+id/btnSpeech"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🎤 Input dengan Suara"
+            android:layout_marginTop="16dp"
+            android:contentDescription="Tombol input deskripsi menggunakan suara"/>
+
+        <!-- SAVE BUTTON -->
+        <Button
+            android:id="@+id/btnSave"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Simpan Task"
+            android:layout_marginTop="20dp"
+            android:backgroundTint="#1976D2"
+            android:textColor="#FFFFFF"
+            android:contentDescription="Tombol Simpan Tugas"/>
+
+    </LinearLayout>
+
+</ScrollView>
